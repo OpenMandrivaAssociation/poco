@@ -13,6 +13,7 @@ Group:          System/Libraries
 URL:            https://pocoproject.org
 Source:         https://github.com/pocoproject/%{name}/archive/%{name}-%{name}-%{version}-release.tar.gz
 BuildRequires:  cmake 
+BuildRequires:  make
 BuildRequires:  fdupes
 BuildRequires:  mysql-devel
 BuildRequires:  ninja
