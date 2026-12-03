@@ -12,6 +12,7 @@ License:        BSL-1.0
 Group:          System/Libraries
 URL:            https://pocoproject.org
 Source:         https://github.com/pocoproject/%{name}/archive/%{name}-%{name}-%{version}-release.tar.gz
+Patch0:         poco-1.14.1-openssl4.patch
 BuildRequires:  cmake 
 BuildRequires:  make
 BuildRequires:  fdupes
